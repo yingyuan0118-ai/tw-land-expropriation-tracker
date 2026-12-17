@@ -1,58 +1,204 @@
 {
- "updated": "2026-12-17 17:00",
+ "updated": "2026-12-18 00:32",
  "projects": [
   {
-   "id": "tainan-tech", "name": "台南科技產業專區", "county": "臺南市", "town": "中西區", "lat": 22.993, "lng": 120.192,
-   "stage": 5, "stage_date": "2026-11-09",
+   "id": "tainan-tech",
+   "name": "台南科技產業專區",
+   "county": "臺南市",
+   "town": "中西區",
+   "lat": 22.993,
+   "lng": 120.192,
+   "stage": 5,
+   "stage_date": "2026-11-09",
    "progress": "內政部於2026-11-09核准區段徵收;公告期間2026-11-17至12-16(30天)。抵價地比例45.15%,申請期限為書面通知送達翌日起30日。",
-   "agency": "臺南市政府地政局", "related": ["學產地活化", "都市計畫變更", "約30.23公頃,產業專用區約17.6公頃"],
-   "price_filter": {"city_code": "D", "town": "中西區", "keywords": []},
-   "links": [{"title": "報導:台南科技產業專區進度", "url": "https://app.storm.mg/lifestyle/11185020"}, {"title": "臺南市政府地政局", "url": "https://landevelopment.tainan.gov.tw/"}, {"title": "內政部地政司-區段徵收", "url": "https://www.land.moi.gov.tw/chhtml/content/72"}],
+   "agency": "臺南市政府地政局",
+   "related": [
+    "學產地活化",
+    "都市計畫變更",
+    "約30.23公頃,產業專用區約17.6公頃"
+   ],
+   "price_filter": {
+    "city_code": "D",
+    "town": "中西區",
+    "keywords": []
+   },
+   "links": [
+    {
+     "title": "報導:台南科技產業專區進度",
+     "url": "https://app.storm.mg/lifestyle/11185020"
+    },
+    {
+     "title": "臺南市政府地政局",
+     "url": "https://landevelopment.tainan.gov.tw/"
+    },
+    {
+     "title": "內政部地政司-區段徵收",
+     "url": "https://www.land.moi.gov.tw/chhtml/content/72"
+    }
+   ],
    "watch_urls": []
   },
   {
-   "id": "banqiao-puqian", "name": "板橋埔墘4-7區區段徵收", "county": "新北市", "town": "板橋區", "lat": 25.003, "lng": 121.462,
-   "stage": 5, "stage_date": "2026-09-23",
+   "id": "banqiao-puqian",
+   "name": "板橋埔墘4-7區區段徵收",
+   "county": "新北市",
+   "town": "板橋區",
+   "lat": 25.003,
+   "lng": 121.462,
+   "stage": 5,
+   "stage_date": "2026-09-23",
    "progress": "內政部2026-09-23審議修正後通過(約3.76公頃);市府預計2026年第4季公告區段徵收並發放補償費,2027上半年施工。",
-   "agency": "新北市政府地政局", "related": ["埔墘地區公共設施改善"],
-   "price_filter": {"city_code": "F", "town": "板橋區", "keywords": []},
-   "links": [{"title": "新北市政府市政新聞", "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=feed715a54c6eb4f694d0f1bcd7ec551"}, {"title": "經濟日報報導", "url": "https://money.udn.com/money/story/5621/9782753"}],
+   "agency": "新北市政府地政局",
+   "related": [
+    "埔墘地區公共設施改善"
+   ],
+   "price_filter": {
+    "city_code": "F",
+    "town": "板橋區",
+    "keywords": []
+   },
+   "links": [
+    {
+     "title": "新北市政府市政新聞",
+     "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=feed715a54c6eb4f694d0f1bcd7ec551"
+    },
+    {
+     "title": "經濟日報報導",
+     "url": "https://money.udn.com/money/story/5621/9782753"
+    }
+   ],
    "watch_urls": []
   },
   {
-   "id": "gangshan-shengsen", "name": "岡山聖森路產業園區區段徵收", "county": "高雄市", "town": "岡山區", "lat": 22.800, "lng": 120.312,
-   "stage": 3, "stage_date": "2026-11-03",
+   "id": "gangshan-shengsen",
+   "name": "岡山聖森路產業園區區段徵收",
+   "county": "高雄市",
+   "town": "岡山區",
+   "lat": 22.8,
+   "lng": 120.312,
+   "stage": 3,
+   "stage_date": "2026-11-03",
    "progress": "內政部都委會2026-11-03(第1112次)審議通過岡山主要計畫第三次通盤檢討;約60公頃(產業專用區約30公頃)。市府接續辦理開發範圍及抵價地比例報核,最快2027年取得產業用地。公益性及必要性先前已經土地徵收審議小組第303次會議審決通過。",
-   "agency": "高雄市政府地政局", "related": ["岡山主要計畫第三次通盤檢討", "大德一路延伸銜接聖森路"],
-   "price_filter": {"city_code": "E", "town": "岡山區", "keywords": []},
-   "links": [{"title": "高雄市地政局:都委會審議通過", "url": "https://landp.kcg.gov.tw/News_Content/2534/227727/"}, {"title": "高雄市都發局:岡山第三次通盤檢討", "url": "https://urban-web.kcg.gov.tw/KDA/web_page/KDAN030201.jsp?PK01=KDA070000001202512002"}],
+   "agency": "高雄市政府地政局",
+   "related": [
+    "岡山主要計畫第三次通盤檢討",
+    "大德一路延伸銜接聖森路"
+   ],
+   "price_filter": {
+    "city_code": "E",
+    "town": "岡山區",
+    "keywords": []
+   },
+   "links": [
+    {
+     "title": "高雄市地政局:都委會審議通過",
+     "url": "https://landp.kcg.gov.tw/News_Content/2534/227727/"
+    },
+    {
+     "title": "高雄市都發局:岡山第三次通盤檢討",
+     "url": "https://urban-web.kcg.gov.tw/KDA/web_page/KDAN030201.jsp?PK01=KDA070000001202512002"
+    }
+   ],
    "watch_urls": []
   },
   {
-   "id": "kaohsiung-dashe", "name": "大社96公頃區段徵收", "county": "高雄市", "town": "大社區", "lat": 22.730, "lng": 120.353,
-   "stage": 3, "stage_date": "2026-09-15",
+   "id": "kaohsiung-dashe",
+   "name": "大社96公頃區段徵收",
+   "county": "高雄市",
+   "town": "大社區",
+   "lat": 22.73,
+   "lng": 120.353,
+   "stage": 3,
+   "stage_date": "2026-09-15",
    "progress": "內政部都委會2026-09-15審議通過大社都市計畫(附帶條件地區專案通盤檢討)案;區段徵收約96公頃,完成後取得公共設施39公頃、住宅區約56公頃。",
-   "agency": "高雄市政府都市發展局、地政局", "related": ["大社都市計畫附帶條件地區專案通盤檢討", "防洪韌性/滯洪排水"],
-   "price_filter": {"city_code": "E", "town": "大社區", "keywords": []},
-   "links": [{"title": "高雄市都發局新聞", "url": "https://urban-web.kcg.gov.tw/KDA/web_page/KDAN030201.jsp?PK01=KDA070000001202609006"}, {"title": "自由時報報導", "url": "https://news.ltn.com.tw/news/life/paper/1770887"}],
+   "agency": "高雄市政府都市發展局、地政局",
+   "related": [
+    "大社都市計畫附帶條件地區專案通盤檢討",
+    "防洪韌性/滯洪排水"
+   ],
+   "price_filter": {
+    "city_code": "E",
+    "town": "大社區",
+    "keywords": []
+   },
+   "links": [
+    {
+     "title": "高雄市都發局新聞",
+     "url": "https://urban-web.kcg.gov.tw/KDA/web_page/KDAN030201.jsp?PK01=KDA070000001202609006"
+    },
+    {
+     "title": "自由時報報導",
+     "url": "https://news.ltn.com.tw/news/life/paper/1770887"
+    }
+   ],
    "watch_urls": []
   },
   {
-   "id": "taipei-shezidao", "name": "社子島整體區段徵收", "county": "臺北市", "town": "士林區", "lat": 25.100, "lng": 121.469,
-   "stage": 4, "stage_date": "2026-05-25",
+   "id": "taipei-shezidao",
+   "name": "社子島整體區段徵收",
+   "county": "臺北市",
+   "town": "士林區",
+   "lat": 25.1,
+   "lng": 121.469,
+   "stage": 4,
+   "stage_date": "2026-05-25",
    "progress": "拆遷安置計畫草案2026-01-28經北市區段徵收及市地重劃委員會審查通過;2026-05-25北市府報請內政部審議,截至2026-08內政部會議資料尚未完成最終審議。",
-   "agency": "臺北市政府地政局", "related": ["社子島防洪與都市計畫", "拆遷安置計畫"],
-   "price_filter": {"city_code": "A", "town": "士林區", "keywords": []},
-   "links": [{"title": "風傳媒:社子島最新進度", "url": "https://app.storm.mg/lifestyle/11174177"}, {"title": "臺北市政府地政局", "url": "https://land.gov.taipei/"}],
+   "agency": "臺北市政府地政局",
+   "related": [
+    "社子島防洪與都市計畫",
+    "拆遷安置計畫"
+   ],
+   "price_filter": {
+    "city_code": "A",
+    "town": "士林區",
+    "keywords": []
+   },
+   "links": [
+    {
+     "title": "風傳媒:社子島最新進度",
+     "url": "https://app.storm.mg/lifestyle/11174177"
+    },
+    {
+     "title": "臺北市政府地政局",
+     "url": "https://land.gov.taipei/"
+    }
+   ],
    "watch_urls": []
   },
   {
-   "id": "kaohsiung-newtown-3", "name": "高雄新市鎮第三期發展區", "county": "高雄市", "town": "橋頭區", "lat": 22.757, "lng": 120.292,
-   "stage": 2, "stage_date": "2026-11-30",
+   "id": "kaohsiung-newtown-3",
+   "name": "高雄新市鎮第三期發展區",
+   "county": "高雄市",
+   "town": "橋頭區",
+   "lat": 22.757,
+   "lng": 120.292,
+   "stage": 2,
+   "stage_date": "2026-11-30",
    "progress": "內政部都委會2026-07-21(第1104次)修正通過主要計畫及細部計畫;2026-11-30起辦理第2次公開展覽。開發範圍127.41公頃台糖土地占主要計畫變更範圍56.14%;最快2027年底取得道路土地後展開區段徵收工程。",
-   "agency": "內政部國土署、高雄市政府", "related": ["變更高雄新市鎮特定區主要計畫(第三期發展區開發)案", "擬定高雄新市鎮特定區第三期細部計畫案"],
-   "price_filter": {"city_code": "E", "town": "橋頭區", "keywords": []},
-   "links": [{"title": "國土署:都委會審議通過新聞", "url": "https://www.nlma.gov.tw/ch/titlelist/news/17570"}, {"title": "都市計畫書圖(國土署PDF)", "url": "https://www.nlma.gov.tw/uploads/files/2b3a294184f0e21f14017a8d9def523e.pdf"}, {"title": "自由時報:橋頭釋出24萬坪", "url": "https://estate.ltn.com.tw/article/29686"}],
+   "agency": "內政部國土署、高雄市政府",
+   "related": [
+    "變更高雄新市鎮特定區主要計畫(第三期發展區開發)案",
+    "擬定高雄新市鎮特定區第三期細部計畫案"
+   ],
+   "price_filter": {
+    "city_code": "E",
+    "town": "橋頭區",
+    "keywords": []
+   },
+   "links": [
+    {
+     "title": "國土署:都委會審議通過新聞",
+     "url": "https://www.nlma.gov.tw/ch/titlelist/news/17570"
+    },
+    {
+     "title": "都市計畫書圖(國土署PDF)",
+     "url": "https://www.nlma.gov.tw/uploads/files/2b3a294184f0e21f14017a8d9def523e.pdf"
+    },
+    {
+     "title": "自由時報:橋頭釋出24萬坪",
+     "url": "https://estate.ltn.com.tw/article/29686"
+    }
+   ],
    "watch_urls": []
   }
  ]
