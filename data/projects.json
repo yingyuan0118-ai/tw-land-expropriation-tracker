@@ -1,5 +1,5 @@
 {
- "updated": "尚未更新",
+ "updated": "2026-12-17 17:07",
  "projects": [
   {
    "id": "demo-1",
@@ -12,13 +12,30 @@
    "stage_date": "2026-01",
    "progress": "示範資料:都市計畫變更審議中",
    "agency": "臺中市政府地政局",
-   "related": ["示範計畫A"],
+   "related": [
+    "示範計畫A"
+   ],
    "demo": true,
-   "price_filter": {"city_code": "B", "town": "北屯區", "keywords": ["示範地段"]},
+   "price_filter": {
+    "city_code": "B",
+    "town": "北屯區",
+    "keywords": [
+     "示範地段"
+    ]
+   },
    "links": [
-    {"title": "全國土地使用分區資料查詢", "url": "https://luz.tcd.gov.tw/"},
-    {"title": "內政部實價登錄", "url": "https://lvr.land.moi.gov.tw/"},
-    {"title": "內政部地政司區段徵收", "url": "https://www.land.moi.gov.tw/"}
+    {
+     "title": "全國土地使用分區資料查詢",
+     "url": "https://luz.tcd.gov.tw/"
+    },
+    {
+     "title": "內政部實價登錄",
+     "url": "https://lvr.land.moi.gov.tw/"
+    },
+    {
+     "title": "內政部地政司區段徵收",
+     "url": "https://www.land.moi.gov.tw/"
+    }
    ],
    "watch_urls": []
   }
