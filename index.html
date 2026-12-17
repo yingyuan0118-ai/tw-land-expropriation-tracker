@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣區段徵收農地追蹤</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>台灣區段徵收農地追蹤</h1>
+<input id="q" type="search" placeholder="搜尋計畫、縣市、鄉鎮、主辦單位…">
+<span id="updated"></span>
+</header>
+<main>
+<aside><div id="list"></div></aside>
+<div id="map"></div>
+<section id="detail" hidden></section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="app.js"></script>
+</body>
+</html>
